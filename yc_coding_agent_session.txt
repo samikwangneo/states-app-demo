@@ -10,8 +10,8 @@ Took us 3 days to notice. Claude Code found it in one session.
 
 ================================================================================
 
-yo so the resume upload is broken on like half the workday sites, it goes
-through the whole flow looks fine but the resume field is empty on submission
+so the resume upload is broken on like half the workday sites, it goes
+through the whole flow looks fine but the resume feild is empty on submission
 i have no idea why, it works on greenhouse and lever totally fine
 
 > Reading src/automation/workday_apply.js ...
@@ -92,8 +92,8 @@ The new upload handler:
 Added tests against a mocked new-style and old-style Workday DOM. Also added
 a test for the closed shadow root fallback using a locked-down fixture.
 
-omg that makes so much sense, i never even thought about shadow DOM being the
-issue. can you also check if this affects the form field autofill too because
+omg that makes so much sense, i literally never thought about shadow DOM being
+the issue. can you also check if this affects the form field autofill too bc
 we fill in name/email/phone on those pages too
 
 > Reading src/automation/field_filler.js ...
@@ -127,8 +127,8 @@ All green. That phone bug was a freebie — worth checking your submission
 success rate on Workday portals after you deploy, I'd expect it to jump
 noticeably.
 
-dude the phone thing alone probably explains why half my test applications
-were going through with no contact info lol. ok one more thing can you add
+the phone thing alone probably explains why half my test applicaitons were
+going through with no contact info lol. ok one more thing can you add
 logging so i can actually see what path it took for each upload
 
 > Editing src/automation/file_upload.js ...
@@ -143,7 +143,7 @@ Logs also emit which selector was matched and how long the upload took, so
 you'll be able to see in your run output exactly which companies triggered
 which path.
 
-this is actually insane it was driving me crazy for days thank you
+this is actually insane, it was driving me crazy for like 3 days straight
 
 ================================================================================
 
